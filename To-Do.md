@@ -5,5 +5,6 @@
 
 
 * Design
-* * Buttons
-* * Farben
+    * Buttons
+    * Farben
+    * Navbar Toggler Fontawesome bars - times
