@@ -1,4 +1,11 @@
 ## To-Do:
+* Registrierung
+   * Vorname + Name unique: $table->unique(['surname', 'name']);
+   * Validation
+
+*
+
+
 * Login Seiten
 
 * Spiel ändern
