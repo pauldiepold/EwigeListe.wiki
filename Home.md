@@ -3,19 +3,16 @@
    * Vorname + Name unique: $table->unique(['surname', 'name']);
    * Validation
 
-* Vue Tutorial
 
 * Neue Runde:
    * Autocomplete
    * 
 
+* Inline Style -> Stylesheet:
+   * views/report/index
+   * views/layouts/nav
+   * 
 
-* Login Seiten
+* Inline Script views/layouts/head
 
-* Spiel ändern
-
-
-* Design
-    * Buttons
-    * Farben
-    * Navbar Toggler Fontawesome bars - times
+[Search for Style](https://github.com/search?l=&p=2&q=style+repo%3Apauldiepold%2FEwigeListe+repo%3Apauldiepold%2FEwigeListe&type=Code)
